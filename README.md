@@ -9,6 +9,7 @@ This is the official implementation of the paper: [ViVa: A Video-Generative Valu
 
 ## ✅ Updates
 
+- `2026.12.17`: ViVa is accepted by ICLR 2027！🎉🎉🎉
 - `2026.4.13`: The code is released.
 
 ## 📋 Overview
